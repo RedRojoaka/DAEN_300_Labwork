@@ -1,0 +1,16 @@
+Assignment_1/
+follow_along_plot.png
+mini_project_day1.pdf
+mini_project_day2.pdf
+IndividualsAndHouseholdsProgramValidRegistrationsV2.csv
+DisasterDeclarationsSummaries.csv
+events.csv
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+.DS_Store
+bigquery-key.json
+*-service-account*.json
+*.db
